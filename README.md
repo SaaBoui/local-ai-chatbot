@@ -23,8 +23,9 @@ Ollama local API
 Open-source language model
     ↓
 Assistant response
+```
 
-##Technologies Used
+## Technologies Used
 
 ```text
 Python
@@ -35,9 +36,10 @@ Qwen / Mistral / Llama open-source models
 HTML
 CSS
 JavaScript
+```
 
 
-##Project Structure
+## Project Structure
 
 ```text
 
