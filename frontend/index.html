@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local AI Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="chat-container">
+    <section class="header">
+      <h1>Local AI Chatbot</h1>
+      <p>FastAPI + Ollama + Open-Source LLM</p>
+    </section>
+
+    <section id="chat-box" class="chat-box">
+      <div class="message assistant">
+        Hello! Send me a message and I will answer using a local open-source model.
+      </div>
+    </section>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Type your message..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
