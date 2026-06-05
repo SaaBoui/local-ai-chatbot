@@ -2,12 +2,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.schemas import ChatRequest, ChatResponse
-from app.ollama_client import generate_reply
+from app.hf_phi3_client import generate_reply
 
 
 app = FastAPI(
     title="Local AI Chatbot API",
-    description="A mini FastAPI backend connected to a local open-source model through Ollama.",
+    description="A mini FastAPI backend connected to Phi-3 through Hugging Face Transformers.",
     version="1.0.0",
 )
 
